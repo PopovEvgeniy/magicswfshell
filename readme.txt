@@ -1,6 +1,6 @@
                                 Magic swf shell
 
-                                  Version 0.4.5.1
+                                  Version 0.4.6
 
                          This software was made by Popov Evgeniy Alekseyevich
 
@@ -13,12 +13,12 @@ The program description.
 
 This program is a graphic shell for Magic Swf.
 Do these steps before the first start:
-1. Put the executable file of the Magic Swf in the Magic swf shell directory.
-2. Put the executable file of the Flash Player Projector in the Magic swf shell directory.
+1. Put the executable file of the Magic Swf to the Magic swf shell directory.
+2. Put the executable file of the Flash Player Projector to the Magic swf shell directory.
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
 
 The source code.
 
@@ -54,3 +54,4 @@ Version history.
 0.4.4: The program was adapted to the new version of Magic Swf.
 0.4.5: The small changes.
 0.4.5.1: The documentation has been updated.
+0.4.6: The program was adapted to the new version of Magic Swf.

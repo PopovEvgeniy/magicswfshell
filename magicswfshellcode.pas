@@ -1,7 +1,7 @@
 unit magicswfshellcode;
 
 {
- This sofware was made by Popov Evgeniy Alekseyevich.
+ This software was made by Popov Evgeniy Alekseyevich.
  It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher).
 }
 
@@ -73,7 +73,7 @@ end;
 
 function compile_flash(const target:string):string;
 var status,player,argument:string;
-var information:array[0..8] of string=('The operation was successfully completed','Cannot open the input file','Cannot create the output file','Cannot read data','Cannot write data','Cannot allocate memory','The executable file of the Flash Player projector was corrupted','The Flash movie was corrupted','Cannot get the file size!');
+var information:array[0..14] of string=('The operation was successfully completed','The input file name is empty','The output file name is empty','Cannot open the input file','Cannot create the output file','Cannot close the output file correctly','Cannot read data!','Cannot write data!','Cannot allocate memory','The executable file of the Flash Player projector was corrupted','The Flash movie was corrupted','Cannot get the file size!','Cannot rewind the file!','The file is too big','The command-line arguments are invalid!');
 var id:Integer;
 begin
  status:='Cannot execute an external program';
@@ -90,7 +90,7 @@ end;
 procedure TMainWindow.window_setup();
 begin
  Application.Title:='Magic swf shell';
- Self.Caption:='Magic swf shell 0.4.5';
+ Self.Caption:='Magic swf shell 0.4.6';
  Self.BorderStyle:=bsDialog;
  Self.Font.Name:=Screen.MenuFont.Name;
  Self.Font.Size:=14;
